@@ -1,0 +1,21 @@
+html,body{
+   overflow-y: hidden;
+}
+.content{
+   display: grid;
+   overflow: hidden;
+   grid-template-columns: 300px 1fr;
+
+}
+.sidebar{
+   overflow-y: auto;
+}
+.maincontent{
+   overflow-y: hidden;
+   height: 200vh;
+   padding: 3rem;
+}
+.maincontentchild{
+   overflow-y: auto;
+   width: 100%;
+}
